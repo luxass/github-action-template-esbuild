@@ -19,8 +19,8 @@ catalogs:
     esbuild: 0.28.2
     oxfmt: 0.80.0
     oxlint: 1.95.0
-    oxlint-tsgolint: 7.0.2008
+    oxlint-tsgolint: 7.0.2009
     typescript: 7.0.2
 
   types:
-    "@types/node": 26.6.10
+    "@types/node": 26.6.11
