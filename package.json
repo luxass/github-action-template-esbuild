@@ -28,5 +28,5 @@
     "oxlint-tsgolint": "catalog:dev",
     "typescript": "catalog:dev"
   },
-  "packageManager": "pnpm@12.23.0"
+  "packageManager": "pnpm@12.24.0"
 }
